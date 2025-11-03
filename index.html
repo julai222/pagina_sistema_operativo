@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enciclopedia de Sistemas Operativos</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚙️</span>
+                <span class="logo-text">SISTEMA OPERATIVO</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio" class="nav-link active" data-section="0">Inicio</a></li>
+                <li><a href="#conceptos" class="nav-link" data-section="1">Conceptos</a></li>
+                <li><a href="#servicios" class="nav-link" data-section="2">Servicios</a></li>
+                <li><a href="#arquitectura" class="nav-link" data-section="3">Arquitectura</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle">🌙</button>
+        </div>
+    </nav>
+
+    <!-- SECCIÓN 1: INICIO -->
+    <section id="inicio" class="section active">
+        <div class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Sistema Operativo</h1>
+                <p class="hero-subtitle">El software fundamental que coordina hardware y aplicaciones</p>
+                <div class="hero-visual">
+                    <div class="circuit-board"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="intro-cards">
+            <div class="intro-card">
+                <div class="card-icon">🖥️</div>
+                <h3>Concepto</h3>
+                <p>Es un software fundamental que actúa como intermediario entre el usuario, las aplicaciones y el hardware, coordinando todos los recursos disponibles.</p>
+            </div>
+            <div class="intro-card">
+                <div class="card-icon">⚡</div>
+                <h3>Función Principal</h3>
+                <p>Gestiona procesos, memoria, dispositivos y proporciona una interfaz para que los usuarios controlen la computadora de forma segura y eficiente.</p>
+            </div>
+            <div class="intro-card">
+                <div class="card-icon">🔒</div>
+                <h3>Objetivo</h3>
+                <p>Permite que múltiples programas funcionen simultáneamente sin conflictos, protegiendo recursos y datos mediante control de acceso.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 2: CONCEPTOS FUNDAMENTALES -->
+    <section id="conceptos" class="section">
+        <h2 class="section-title">Conceptos Fundamentales</h2>
+
+        <!-- Tipos de Sistemas Operativos -->
+        <div class="subsection">
+            <h3 class="subsection-title">Tipos de Sistemas Operativos</h3>
+            <div class="os-types-grid">
+                <!-- Agregando cards clickeables para Tipos de SO -->
+                <div class="os-type-card" onclick="openOSModal('windows')">
+                    <div class="os-icon">🪟</div>
+                    <h4>Windows</h4>
+                    <p>Interfaz gráfica, uso doméstico y empresarial</p>
+                    <span class="click-hint">Haz click para más info</span>
+                </div>
+
+                <div class="os-type-card" onclick="openOSModal('macos')">
+                    <div class="os-icon">🍎</div>
+                    <h4>macOS</h4>
+                    <p>Basado en Unix, diseño premium</p>
+                    <span class="click-hint">Haz click para más info</span>
+                </div>
+
+                <div class="os-type-card" onclick="openOSModal('linux')">
+                    <div class="os-icon">🐧</div>
+                    <h4>Linux</h4>
+                    <p>Código abierto, servidores y embedded</p>
+                    <span class="click-hint">Haz click para más info</span>
+                </div>
+
+                <div class="os-type-card" onclick="openOSModal('android')">
+                    <div class="os-icon">🤖</div>
+                    <h4>Android</h4>
+                    <p>Móviles y tablets, basado en Linux</p>
+                    <span class="click-hint">Haz click para más info</span>
+                </div>
+
+                <div class="os-type-card" onclick="openOSModal('ios')">
+                    <div class="os-icon">📱</div>
+                    <h4>iOS</h4>
+                    <p>Dispositivos Apple, seguridad avanzada</p>
+                    <span class="click-hint">Haz click para más info</span>
+                </div>
+
+                <div class="os-type-card" onclick="openOSModal('unix')">
+                    <div class="os-icon">🖲️</div>
+                    <h4>UNIX</h4>
+                    <p>Servidores, estable y robusto</p>
+                    <span class="click-hint">Haz click para más info</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- BIOS y UEFI -->
+        <div class="subsection">
+            <h3 class="subsection-title">BIOS y UEFI</h3>
+            <div class="comparison-table">
+                <div class="table-row header">
+                    <div class="table-cell">Característica</div>
+                    <div class="table-cell">BIOS</div>
+                    <div class="table-cell">UEFI</div>
+                </div>
+                <div class="table-row">
+                    <div class="table-cell"><strong>Año Creación</strong></div>
+                    <div class="table-cell">1983</div>
+                    <div class="table-cell">2005</div>
+                </div>
+                <div class="table-row">
+                    <div class="table-cell"><strong>Interfaz</strong></div>
+                    <div class="table-cell">Texto azul y blanco</div>
+                    <div class="table-cell">Gráfica moderna</div>
+                </div>
+                <div class="table-row">
+                    <div class="table-cell"><strong>Velocidad Boot</strong></div>
+                    <div class="table-cell">Lenta</div>
+                    <div class="table-cell">Rápida</div>
+                </div>
+                <div class="table-row">
+                    <div class="table-cell"><strong>Seguridad</strong></div>
+                    <div class="table-cell">Básica</div>
+                    <div class="table-cell">Secure Boot</div>
+                </div>
+                <div class="table-row">
+                    <div class="table-cell"><strong>Particiones</strong></div>
+                    <div class="table-cell">MBR (4 máx)</div>
+                    <div class="table-cell">GPT (128 máx)</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Firmware -->
+        <div class="subsection">
+            <h3 class="subsection-title">Firmware</h3>
+            <div class="info-box">
+                <div class="info-header">
+                    <h4>¿Qué es?</h4>
+                </div>
+                <p>Software integrado directamente en el hardware que controla las funciones básicas del dispositivo antes de cargar el SO.</p>
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <span class="feature-icon">💾</span>
+                        <div>
+                            <strong>Almacenamiento</strong>
+                            <p>Reside en memoria no volátil (ROM, EEPROM, Flash)</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">⚙️</span>
+                        <div>
+                            <strong>Función</strong>
+                            <p>Se ejecuta automáticamente al encender y comunica con componentes</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🔄</span>
+                        <div>
+                            <strong>Actualización</strong>
+                            <p>Puede ser actualizado cuidadosamente para mejorar rendimiento</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- El Kernel -->
+        <div class="subsection">
+            <h3 class="subsection-title">El Kernel: Núcleo del Sistema</h3>
+            <p class="subsection-desc">El kernel es el "jefe" que coordina todo: CPU, memoria, dispositivos y permite que programas funcionen sin interferencias.</p>
+            
+            <div class="kernel-types">
+                <div class="kernel-card">
+                    <h4 class="kernel-title">Monolítico</h4>
+                    <div class="kernel-pros">
+                        <span class="badge-success">✓ Muy rápido</span>
+                    </div>
+                    <div class="kernel-cons">
+                        <span class="badge-danger">✗ Riesgo de fallos sistémicos</span>
+                    </div>
+                    <p><strong>Ejemplos:</strong> Linux, Unix clásico</p>
+                    <p class="kernel-desc">Todo integrado en un único bloque</p>
+                </div>
+                <div class="kernel-card">
+                    <h4 class="kernel-title">Microkernel</h4>
+                    <div class="kernel-pros">
+                        <span class="badge-success">✓ Más estable y seguro</span>
+                    </div>
+                    <div class="kernel-cons">
+                        <span class="badge-danger">✗ Más lento</span>
+                    </div>
+                    <p><strong>Ejemplos:</strong> Minix, QNX</p>
+                    <p class="kernel-desc">Solo funciones básicas en el kernel</p>
+                </div>
+                <div class="kernel-card">
+                    <h4 class="kernel-title">Híbrido</h4>
+                    <div class="kernel-pros">
+                        <span class="badge-success">✓ Equilibrio óptimo</span>
+                    </div>
+                    <div class="kernel-cons">
+                        <span class="badge-danger">✗ Más complejo</span>
+                    </div>
+                    <p><strong>Ejemplos:</strong> Windows NT, macOS</p>
+                    <p class="kernel-desc">Combina lo mejor de ambos mundos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 3: SERVICIOS DEL SISTEMA OPERATIVO -->
+    <section id="servicios" class="section">
+        <h2 class="section-title">Servicios del Sistema Operativo</h2>
+        <p class="section-desc">Los servicios son funciones que permiten que programas y usuarios utilicen recursos de forma organizada, eficiente y segura.</p>
+
+        <div class="services-container">
+            <!-- Gestión de Procesos -->
+            <div class="service-card expandable">
+                <div class="service-header" onclick="toggleService(this)">
+                    <div class="service-icon">⚙️</div>
+                    <div class="service-title-desc">
+                        <h3>Gestión de Procesos</h3>
+                        <p>Crear, planificar y finalizar programas</p>
+                    </div>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="service-content">
+                    <div class="content-inner">
+                        <h4>¿Qué hace?</h4>
+                        <p>Se encarga de crear, planificar y finalizar los programas que se ejecutan, coordinando varios al mismo tiempo.</p>
+                        <div class="features">
+                            <span class="feature">Creación de procesos</span>
+                            <span class="feature">Planificación (scheduling)</span>
+                            <span class="feature">Cambio de contexto</span>
+                            <span class="feature">Terminación ordenada</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gestión de Memoria -->
+            <div class="service-card expandable">
+                <div class="service-header" onclick="toggleService(this)">
+                    <div class="service-icon">🧠</div>
+                    <div class="service-title-desc">
+                        <h3>Gestión de Memoria</h3>
+                        <p>Asignar y liberar espacio en RAM</p>
+                    </div>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="service-content">
+                    <div class="content-inner">
+                        <h4>¿Qué hace?</h4>
+                        <p>Asigna y libera espacio en la RAM según lo necesiten las aplicaciones, evitando conflictos entre ellas.</p>
+                        <div class="features">
+                            <span class="feature">Asignación de RAM</span>
+                            <span class="feature">Protección de memoria</span>
+                            <span class="feature">Virtual memory</span>
+                            <span class="feature">Garbage collection</span>
+                        </div>
+                        <div class="memory-visual">
+                            <div class="memory-bar">
+                                <div class="memory-used" style="width: 65%;">SO: 25% | App1: 22% | App2: 18%</div>
+                                <div class="memory-free" style="width: 35%;">Libre: 35%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gestión de Archivos -->
+            <div class="service-card expandable">
+                <div class="service-header" onclick="toggleService(this)">
+                    <div class="service-icon">📁</div>
+                    <div class="service-title-desc">
+                        <h3>Gestión de Archivos</h3>
+                        <p>Organizar almacenamiento y permisos</p>
+                    </div>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="service-content">
+                    <div class="content-inner">
+                        <h4>¿Qué hace?</h4>
+                        <p>Organiza cómo se almacenan y recuperan los datos, controlando los permisos de acceso a cada archivo.</p>
+                        <div class="features">
+                            <span class="feature">Creación de directorios</span>
+                            <span class="feature">Lectura/Escritura</span>
+                            <span class="feature">Control de permisos</span>
+                            <span class="feature">Recuperación de datos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gestión de Dispositivos E/S -->
+            <div class="service-card expandable">
+                <div class="service-header" onclick="toggleService(this)">
+                    <div class="service-icon">🖥️</div>
+                    <div class="service-title-desc">
+                        <h3>Gestión de Dispositivos E/S</h3>
+                        <p>Comunicación con periféricos</p>
+                    </div>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="service-content">
+                    <div class="content-inner">
+                        <h4>¿Qué hace?</h4>
+                        <p>Permite que los programas se comuniquen con periféricos como teclado, ratón, impresoras o discos duros.</p>
+                        <div class="features">
+                            <span class="feature">Drivers de dispositivos</span>
+                            <span class="feature">Buffer de entrada/salida</span>
+                            <span class="feature">Interrupciones</span>
+                            <span class="feature">Control de periféricos</span>
+                        </div>
+                        <div class="devices-list">
+                            <p><strong>Periféricos comunes:</strong></p>
+                            <div class="device-items">
+                                <span class="device">⌨️ Teclado</span>
+                                <span class="device">🖱️ Ratón</span>
+                                <span class="device">🖨️ Impresora</span>
+                                <span class="device">💾 Disco Duro</span>
+                                <span class="device">📡 Red</span>
+                                <span class="device">🎤 Micrófono</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Seguridad y Protección -->
+            <div class="service-card expandable">
+                <div class="service-header" onclick="toggleService(this)">
+                    <div class="service-icon">🔒</div>
+                    <div class="service-title-desc">
+                        <h3>Seguridad y Protección</h3>
+                        <p>Proteger datos contra accesos no autorizados</p>
+                    </div>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="service-content">
+                    <div class="content-inner">
+                        <h4>¿Qué hace?</h4>
+                        <p>Se encarga de proteger los datos y recursos frente a accesos no autorizados mediante contraseñas, permisos y barreras contra malware.</p>
+                        <div class="features">
+                            <span class="feature">Autenticación de usuarios</span>
+                            <span class="feature">Control de acceso (ACL)</span>
+                            <span class="feature">Cifrado de datos</span>
+                            <span class="feature">Firewall</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gestión de Comunicaciones -->
+            <div class="service-card expandable">
+                <div class="service-header" onclick="toggleService(this)">
+                    <div class="service-icon">📡</div>
+                    <div class="service-title-desc">
+                        <h3>Gestión de Comunicaciones</h3>
+                        <p>Sincronización y comunicación entre procesos</p>
+                    </div>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="service-content">
+                    <div class="content-inner">
+                        <h4>¿Qué hace?</h4>
+                        <p>Facilita la comunicación y sincronización entre procesos e hilos, evitando conflictos en el acceso a recursos.</p>
+                        <div class="features">
+                            <span class="feature">Mensajes entre procesos</span>
+                            <span class="feature">Semáforos</span>
+                            <span class="feature">Mutexes</span>
+                            <span class="feature">Pipes y sockets</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gestión de Recursos -->
+            <div class="service-card expandable">
+                <div class="service-header" onclick="toggleService(this)">
+                    <div class="service-icon">⚡</div>
+                    <div class="service-title-desc">
+                        <h3>Gestión de Recursos</h3>
+                        <p>Asignación óptima de CPU y hardware</p>
+                    </div>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="service-content">
+                    <div class="content-inner">
+                        <h4>¿Qué hace?</h4>
+                        <p>Distribuye los recursos del sistema (CPU, memoria, ancho de banda) de forma equitativa y eficiente entre los procesos.</p>
+                        <div class="features">
+                            <span class="feature">Asignación de CPU</span>
+                            <span class="feature">Balance de carga</span>
+                            <span class="feature">Prioridades</span>
+                            <span class="feature">Prevención de deadlock</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interfaz con el Usuario -->
+            <div class="service-card expandable">
+                <div class="service-header" onclick="toggleService(this)">
+                    <div class="service-icon">👤</div>
+                    <div class="service-title-desc">
+                        <h3>Interfaz con el Usuario</h3>
+                        <p>Interacción y control del sistema</p>
+                    </div>
+                    <span class="toggle-icon">+</span>
+                </div>
+                <div class="service-content">
+                    <div class="content-inner">
+                        <h4>¿Qué hace?</h4>
+                        <p>Brinda una interfaz gráfica (GUI) o de línea de comandos (CLI) que facilita la interacción y control del sistema.</p>
+                        <div class="features">
+                            <span class="feature">GUI (escritorio, ventanas)</span>
+                            <span class="feature">CLI (terminal, comandos)</span>
+                            <span class="feature">Gestos táctiles</span>
+                            <span class="feature">Accesibilidad</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 4: ARQUITECTURA Y PARTICIONES -->
+    <section id="arquitectura" class="section">
+        <h2 class="section-title">Arquitectura y Particiones</h2>
+
+        <!-- Particiones de Disco -->
+        <div class="subsection">
+            <h3 class="subsection-title">Partición de Disco: MBR vs GPT</h3>
+            <p class="subsection-desc">Las particiones dividen el disco duro en secciones lógicas independientes. Existen dos esquemas principales:</p>
+
+            <div class="partition-comparison">
+                <div class="partition-card mbr-card">
+                    <h4>MBR (Master Boot Record)</h4>
+                    <div class="partition-info">
+                        <div class="info-item">
+                            <strong>Año:</strong> 1983
+                        </div>
+                        <div class="info-item">
+                            <strong>Capacidad máx:</strong> 2 TB
+                        </div>
+                        <div class="info-item">
+                            <strong>Particiones máx:</strong> 4 primarias
+                        </div>
+                        <div class="info-item">
+                            <strong>Compatible con:</strong> BIOS
+                        </div>
+                    </div>
+                    <div class="pros-cons">
+                        <div class="pros">
+                            <p><strong>✓ Ventajas:</strong></p>
+                            <ul>
+                                <li>Máxima compatibilidad</li>
+                                <li>Estándar establecido</li>
+                            </ul>
+                        </div>
+                        <div class="cons">
+                            <p><strong>✗ Desventajas:</strong></p>
+                            <ul>
+                                <li>Limitado a 2 TB</li>
+                                <li>Tabla de particiones vulnerable</li>
+                                <li>Menos flexible</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="partition-card gpt-card">
+                    <h4>GPT (GUID Partition Table)</h4>
+                    <div class="partition-info">
+                        <div class="info-item">
+                            <strong>Año:</strong> 2005
+                        </div>
+                        <div class="info-item">
+                            <strong>Capacidad máx:</strong> Ilimitada (>2 TB)
+                        </div>
+                        <div class="info-item">
+                            <strong>Particiones máx:</strong> 128 (Windows)
+                        </div>
+                        <div class="info-item">
+                            <strong>Compatible con:</strong> UEFI
+                        </div>
+                    </div>
+                    <div class="pros-cons">
+                        <div class="pros">
+                            <p><strong>✓ Ventajas:</strong></p>
+                            <ul>
+                                <li>Soporta discos muy grandes</li>
+                                <li>Más confiable (copias backup)</li>
+                                <li>Identificadores GUID únicos</li>
+                            </ul>
+                        </div>
+                        <div class="cons">
+                            <p><strong>✗ Desventajas:</strong></p>
+                            <ul>
+                                <li>Requiere UEFI</li>
+                                <li>No compatible con sistemas antiguos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Herramientas de Particionado -->
+            <div class="tools-section">
+                <h4>Herramientas de Particionado</h4>
+                <p class="tools-desc">Existen programas especializados para crear, editar y gestionar particiones más allá de las herramientas nativas:</p>
+                
+                <div class="tools-grid">
+                    <div class="tool-item">
+                        <h5>EaseUS Partition Master</h5>
+                        <p>Interfaz amigable, redimensionamiento, conversión MBR↔GPT</p>
+                    </div>
+                    <div class="tool-item">
+                        <h5>MiniTool Partition Wizard</h5>
+                        <p>Clonación de discos, recuperación de particiones</p>
+                    </div>
+                    <div class="tool-item">
+                        <h5>AOMEI Partition Assistant</h5>
+                        <p>Gestión completa, alineación de particiones</p>
+                    </div>
+                    <div class="tool-item">
+                        <h5>Paragon Partition Manager</h5>
+                        <p>Windows y Linux, funciones avanzadas</p>
+                    </div>
+                    <div class="tool-item">
+                        <h5>GParted (Linux)</h5>
+                        <p>Herramienta gráfica nativa de Linux</p>
+                    </div>
+                    <div class="tool-item">
+                        <h5>Parted Magic</h5>
+                        <p>LiveCD, entornos técnicos especializados</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Arquitectura en Capas -->
+        <div class="subsection">
+            <h3 class="subsection-title">Arquitectura de Capas del Sistema Operativo</h3>
+            <!-- Haciendo las capas clickeables con modales -->
+            <div class="layers-diagram">
+                <div class="layer layer-user clickable-layer" onclick="openLayerModal('applications')">
+                    <div class="layer-label">Aplicaciones y Usuarios</div>
+                    <span class="layer-hint">Click para detalles</span>
+                </div>
+                <div class="layer layer-shell clickable-layer" onclick="openLayerModal('shell')">
+                    <div class="layer-label">Shell (GUI/CLI)</div>
+                    <span class="layer-hint">Click para detalles</span>
+                </div>
+                <div class="layer layer-services clickable-layer" onclick="openLayerModal('services')">
+                    <div class="layer-label">Servicios del SO</div>
+                    <span class="layer-hint">Click para detalles</span>
+                </div>
+                <div class="layer layer-kernel clickable-layer" onclick="openLayerModal('kernel')">
+                    <div class="layer-label">Kernel</div>
+                    <span class="layer-hint">Click para detalles</span>
+                </div>
+                <div class="layer layer-hardware clickable-layer" onclick="openLayerModal('hardware')">
+                    <div class="layer-label">Hardware</div>
+                    <span class="layer-hint">Click para detalles</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal para Tipos de SO -->
+    <div id="osModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('osModal')">&times;</span>
+            <div id="osModalBody"></div>
+        </div>
+    </div>
+
+    <!-- Modal para Capas de Arquitectura -->
+    <div id="layerModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('layerModal')">&times;</span>
+            <div id="layerModalBody"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 Enciclopedia de Sistemas Operativos | Educación Tecnológica</p>
+    </footer>
+
+    <script src="script/app.js"></script>
+</body>
+</html>
